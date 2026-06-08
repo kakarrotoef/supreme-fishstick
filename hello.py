@@ -1,1 +1,1 @@
-print("Hello, supreme fishstick! 🐟")
+print("Hello, supreme fishstick!")
